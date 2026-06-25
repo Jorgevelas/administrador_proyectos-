@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Proyectos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>PROYECTO: GESTOR DE PROYECTOS EMPRESARIALES</h1>
+
+        <nav>
+            <a href="#">Dashboard</a>
+            <a class="active" href="#">Proyectos</a>
+            <a href="#">Reportes</a>
+            <a href="#">Configuraciones</a>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <aside>
+
+            <button class="new-btn" id="openModal">
+                Nuevo Proyecto
+            </button>
+
+            <ul>
+                <li><i class="fa-solid fa-plus"></i> Nuevo Proyecto</li>
+                <li><i class="fa-solid fa-list"></i> Mis Tareas</li>
+                <li><i class="fa-solid fa-bolt"></i> Urgentes</li>
+                <li><i class="fa-solid fa-circle-check"></i> Completados</li>
+            </ul>
+
+        </aside>
+
+        <main>
+
+            <div class="top-bar">
+
+                <h2>Proyectos Activos</h2>
+
+                <button class="new-btn" id="openModal2">
+                    <i class="fa-solid fa-plus"></i>
+                    Nuevo Proyecto
+                </button>
+
+            </div>
+
+            <div class="search-box">
+
+                <input type="text" id="search" placeholder="Buscar proyecto...">
+
+            </div>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Estado</th>
+                        <th>Responsable</th>
+                        <th>Fecha</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+
+                <tbody id="projectTable"></tbody>
+
+            </table>
+
+        </main>
+
+    </div>
+
+    <!-- Modal -->
+
+    <div class="modal" id="modal">
+
+        <div class="modal-content">
+
+            <h3>Añadir Nuevo Proyecto</h3>
+
+            <input type="text" id="nombre" placeholder="Nombre del proyecto">
+
+            <select id="estado">
+                <option>Pendiente</option>
+                <option>En Proceso</option>
+                <option>Completado</option>
+            </select>
+
+            <input type="text" id="responsable" placeholder="Responsable">
+
+            <input type="date" id="fecha">
+
+            <div class="buttons">
+                <button onclick="guardarProyecto()">
+                    Guardar
+                </button>
+
+                <button onclick="cerrarModal()">
+                    Cancelar
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
